@@ -1,1 +1,1 @@
-![](http://i.imgur.com/SPDjNw9.jpg?1)![](http://i.imgur.com/ArJENxy.jpg)![](http://i.imgur.com/wv0sUSz.png)![](http://i.imgur.com/6EjQCDO.jpg)Welcome to the Wiki wiki!
+![](http://i.imgur.com/SPDjNw9.jpg?1)![](http://i.imgur.com/ArJENxy.jpg)![](http://i.imgur.com/wv0sUSz.png)![](http://i.imgur.com/6EjQCDO.jpg) ![](http://d.facdn.net/art/ph0t0n0k0/1484300914/1484300914.ph0t0n0k0_kindred1.png)Welcome to the Wiki wiki!
